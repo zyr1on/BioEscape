@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 994394442697021973}
   - component: {fileID: 3996183607782700005}
   - component: {fileID: 7270165940525022044}
-  - component: {fileID: 8833212167385130054}
+  - component: {fileID: 3929917217480788322}
   m_Layer: 0
   m_Name: Object_3
   m_TagString: Untagged
@@ -91,8 +91,8 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &8833212167385130054
-MeshCollider:
+--- !u!65 &3929917217480788322
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -109,10 +109,9 @@ MeshCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4977131475666943381, guid: 5064edfc395d200499ac802ec9334940, type: 3}
+  serializedVersion: 3
+  m_Size: {x: 1.3423214, y: 4.218778, z: 2.373947}
+  m_Center: {x: -10.254954, y: 1.629639, z: 1.3030494}
 --- !u!1 &7321893031280623245
 GameObject:
   m_ObjectHideFlags: 0
@@ -157,7 +156,7 @@ GameObject:
   - component: {fileID: 2467611663573082082}
   - component: {fileID: 8402952522855016550}
   - component: {fileID: 3092296282489707749}
-  - component: {fileID: 5497405584975927671}
+  - component: {fileID: 7661568970420723867}
   m_Layer: 0
   m_Name: Object_2
   m_TagString: Untagged
@@ -237,8 +236,8 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &5497405584975927671
-MeshCollider:
+--- !u!65 &7661568970420723867
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -255,10 +254,9 @@ MeshCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: -7227129179611170996, guid: 5064edfc395d200499ac802ec9334940, type: 3}
+  serializedVersion: 3
+  m_Size: {x: 0.74856853, y: 3.500001, z: 2.5}
+  m_Center: {x: -10.625715, y: 1.5118415, z: 1.289456}
 --- !u!1 &9141991588647451351
 GameObject:
   m_ObjectHideFlags: 0

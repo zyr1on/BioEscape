@@ -77,7 +77,7 @@ GameObject:
   - component: {fileID: 3660448007034534795}
   - component: {fileID: 6069528236261823286}
   - component: {fileID: 4232324524002889796}
-  - component: {fileID: 2105103561915612026}
+  - component: {fileID: 9094689030305704300}
   m_Layer: 0
   m_Name: Object_13
   m_TagString: Untagged
@@ -157,8 +157,8 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &2105103561915612026
-MeshCollider:
+--- !u!65 &9094689030305704300
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -175,10 +175,9 @@ MeshCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: -3827478758199882477, guid: 5064edfc395d200499ac802ec9334940, type: 3}
+  serializedVersion: 3
+  m_Size: {x: 1.403007, y: 1.403008, z: 1.736396}
+  m_Center: {x: -2.9999986, y: 5.014594, z: 2.166312}
 --- !u!1 &5131735695181515477
 GameObject:
   m_ObjectHideFlags: 0
@@ -190,7 +189,7 @@ GameObject:
   - component: {fileID: 8607536630795520099}
   - component: {fileID: 9098883467993922929}
   - component: {fileID: 3834690173885329776}
-  - component: {fileID: 3880379084185684936}
+  - component: {fileID: 3752361593875969489}
   m_Layer: 0
   m_Name: Object_12
   m_TagString: Untagged
@@ -270,8 +269,8 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &3880379084185684936
-MeshCollider:
+--- !u!65 &3752361593875969489
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -288,10 +287,9 @@ MeshCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 2883654815081506176, guid: 5064edfc395d200499ac802ec9334940, type: 3}
+  serializedVersion: 3
+  m_Size: {x: 4, y: 4, z: 0.133905}
+  m_Center: {x: -3, y: 5, z: 0.0669525}
 --- !u!1 &8868986328765243826
 GameObject:
   m_ObjectHideFlags: 0
@@ -303,7 +301,7 @@ GameObject:
   - component: {fileID: 1321250030016488996}
   - component: {fileID: 3932714517942086869}
   - component: {fileID: 2787429757551446063}
-  - component: {fileID: 4572875603401543197}
+  - component: {fileID: 5302163023147465850}
   m_Layer: 0
   m_Name: Object_11
   m_TagString: Untagged
@@ -383,8 +381,8 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &4572875603401543197
-MeshCollider:
+--- !u!65 &5302163023147465850
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -401,7 +399,6 @@ MeshCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 1690106161816645680, guid: 5064edfc395d200499ac802ec9334940, type: 3}
+  serializedVersion: 3
+  m_Size: {x: 3.2541847, y: 3.245904, z: 3.890124}
+  m_Center: {x: -2.9999995, y: 5.014595, z: 1.9871521}

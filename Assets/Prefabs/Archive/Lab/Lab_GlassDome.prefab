@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 7727189839367005913}
   - component: {fileID: 2359648334508962595}
   - component: {fileID: 1007302690114001853}
-  - component: {fileID: 7553003056062769361}
+  - component: {fileID: 4318215101731034760}
   m_Layer: 0
   m_Name: Copule(Clone)
   m_TagString: Untagged
@@ -92,8 +92,8 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &7553003056062769361
-MeshCollider:
+--- !u!65 &4318215101731034760
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -110,10 +110,9 @@ MeshCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: -8609291191397546719, guid: 7e8f55df2ce3e7c47b47825f4368f494, type: 3}
+  serializedVersion: 3
+  m_Size: {x: 0.019021157, y: 0.019999998, z: 0.010316176}
+  m_Center: {x: 0, y: 0, z: 0.004932887}
 --- !u!1 &6679620064033266533
 GameObject:
   m_ObjectHideFlags: 0

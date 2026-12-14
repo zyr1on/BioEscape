@@ -3,10 +3,10 @@
 Üretim: 2026-12-14, `Assets/Scripts/Editor/ArchiveBuilder.cs` ile. Orijinal modellere dokunulmadı; prefab'lar mesh'lere referans verir.
 Boyutlar prefab kökünün yerel ekseninde (X × Y × Z, metre). **Y yukarı**. Pivot aksi yazılmadıkça alt-orta (zemine oturur).
 Warehouse `WH` ve Modular prefab'ları paket prefab'ının **varyantıdır** (paket pivotu korunur). Diğerleri modelden kuruldu.
-Kütleler tahmindir, **teyit bekliyor** (25 kg yük bulmacası için önemli).
+Collider politikası: Lab, Prop, Tool ve Light prefab'larında Box (çok parçalılarda parça başına Box); Structure ve açıklıklı kapı çerçevelerinde MeshCollider; FX'te yok. Kütle ve Rigidbody Aşama 1'de bilerek eklenmedi.
 Önizleme: `Assets/Scenes/Sandbox/ArchiveGallery.unity`
 
-## Lab (37)
+## Lab (40)
 
 | Prefab | Açıklama | Kaynak | Boyut (m) | Tris | Collider | Etkileşim | Not |
 |---|---|---|---|---|---|---|---|
@@ -16,8 +16,9 @@ Kütleler tahmindir, **teyit bekliyor** (25 kg yük bulmacası için önemli).
 | `Lab_ChamberCell_Military` | Askeri tip numune / enerji hücresi kabı. | sketchfab/props/kronon-x-experimental-drug/source/Bottles_Kronon-X.fbx | 0.15×0.38×0.17 | 1652 | Box | Grab RB 3kg | Socket yuvası adayı |
 | `Lab_ControlPanel_A` | Ayaklı kontrol paneli (2,85 m), ekran emisyonlu. | sketchfab/props/scifi-panel/source/SM_Panel_3_embedded.fbx | 0.67×2.85×1.00 | 1400 | Box | static |  |
 | `Lab_Desk_A` | Işıklı sci-fi laboratuvar masası. | sketchfab/props/scifi-desk/source/SM_des_embedded.fbx | 0.64×0.92×1.74 | 476 | Box | static |  |
-| `Lab_GlassDome` | Çelik iskeletli cam kubbe (1,9 m). | sketchfab/props/dome-structure/source/Copule.fbx | 1.90×1.03×2.00 | 1356 | Mesh | static | Numune kafesi / dekor |
+| `Lab_GlassDome` | Çelik iskeletli cam kubbe (1,9 m). | sketchfab/props/dome-structure/source/Copule.fbx | 1.90×1.03×2.00 | 1356 | Box | static | Numune kafesi / dekor |
 | `Lab_HotLiquidsCase` | Sıcak sıvı taşıma silindiri. | sketchfab/props/cylinder_hot_liquids_case/cylinder_hot_liquids_case.glb | 0.23×0.24×0.26 | 35948 | Box | Grab RB 1,5kg | 36k tris; kimya |
+| `Lab_InfoTerminal_Wall` | Küçük duvar bilgi terminali (16 cm). | fab/light/SciFiLightPack/…/P_Sci_Fi_Info_Terminal.prefab | 0.10×0.16×0.04 | 300 | Box | static |  |
 | `Lab_MedicalTrolley` | Tıbbi servis arabası, 4 LOD'lu. | cgtrader/props/Medical_Trolley/FBX/MedicalTrolley_LODS.fbx | 0.80×0.91×0.53 | 4476 | Box | RB 18kg | Ölçek ×3; itilebilir; LOD |
 | `Lab_Phial_Blank_A` | Etiketsiz test tüpü. | sketchfab/props/test-tube-mutations/source/Phials_Collection.fbx | 0.04×0.21×0.04 | 1080 | Box | Grab RB 0,08kg | Kimya bulmacası |
 | `Lab_Phial_Blank_B` | Etiketsiz test tüpü (ikinci form). | sketchfab/props/test-tube-mutations/source/Phials_Collection.fbx | 0.04×0.21×0.04 | 856 | Box | Grab RB 0,08kg |  |
@@ -29,26 +30,28 @@ Kütleler tahmindir, **teyit bekliyor** (25 kg yük bulmacası için önemli).
 | `Lab_SciFi_Device_Motor` | Cihazın motor ünitesi tek başına. | sketchfab/props/sci-fi-device/source/USED SCI FI DEVICE.fbx | 0.94×0.94×0.57 | 6072 | Box | static | 6k tris |
 | `Lab_SciLab_Cabinet_Tall` | Uzun numune dolabı (4 m, camlı bölmeler). | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 2.08×3.99×1.73 | 22044 | Box | static | 22k tris |
 | `Lab_SciLab_Cabinet_Wall` | Cam kapaklı dar duvar dolabı. | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 0.88×2.58×2.08 | 2016 | Box | static |  |
-| `Lab_SciLab_ContainmentTube` | Mavi sıvılı büyük muhafaza tüpü ve taban plakası. | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 4.00×3.93×4.00 | 17728 | Mesh×3 | static | 4 × 4 m taban |
-| `Lab_SciLab_ControlStation` | Duvar paneli + yeşil ekranlı kontrol konsolu. | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 1.42×2.50×4.22 | 31665 | Mesh×2 | static | 31k tris; bulmaca terminali adayı |
+| `Lab_SciLab_ContainmentTube` | Mavi sıvılı büyük muhafaza tüpü ve taban plakası. | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 4.00×3.93×4.00 | 17728 | Box×3 | static | 4 × 4 m taban |
+| `Lab_SciLab_ControlStation` | Duvar paneli + yeşil ekranlı kontrol konsolu. | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 1.42×2.50×4.22 | 31665 | Box×2 | static | 31k tris; bulmaca terminali adayı |
 | `Lab_SciLab_InfoStand` | Ayaklı bilgi panosu. | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 0.45×1.23×0.61 | 4306 | Box | static |  |
 | `Lab_SciLab_Jar_Large` | Büyük numune kavanozu. | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 0.33×0.48×0.33 | 12480 | Box | static | Kavrama eklenmedi |
 | `Lab_SciLab_Jar_Small` | Küçük numune kavanozu. | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 0.12×0.23×0.12 | 2560 | Box | static | Kavrama eklenmedi |
 | `Lab_SciLab_PipeMachine_Back` | Duvara yaslı boru kolonu (arka). | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 0.55×2.80×2.62 | 10148 | Box | static |  |
 | `Lab_SciLab_PipeMachine_Front` | Boru ve valfli makine ünitesi (ön). | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 1.10×1.44×2.83 | 16580 | Box | static |  |
 | `Lab_SciLab_Table` | Lab masası, üstünde cam vitrin. | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 2.65×1.22×1.49 | 7108 | Box | static |  |
-| `Lab_Teleporter_Base` | Işınlanma makinesinin taban platformu ve kelepçeleri. | sketchfab/props/scifi_teleporter_machine/scifi_teleporter_machine.glb | 3.00×0.38×2.59 | 8144 | Mesh×17 | static | Parçalar ortak orijinde |
+| `Lab_Teleporter_Base` | Işınlanma makinesinin taban platformu ve kelepçeleri. | sketchfab/props/scifi_teleporter_machine/scifi_teleporter_machine.glb | 3.00×0.38×2.59 | 8144 | Box×17 | static | Parçalar ortak orijinde |
 | `Lab_Teleporter_PowerCoil` | Üstteki güç bobini (halkalar + kırmızı çekirdek). | sketchfab/props/scifi_teleporter_machine/scifi_teleporter_machine.glb | 1.70×0.32×1.70 | 32496 | Box |  | 32k tris; ayrı döndürülebilir |
 | `Lab_Teleporter_Sensors` | Işınlanma makinesinin sensör direkleri. | sketchfab/props/scifi_teleporter_machine/scifi_teleporter_machine.glb | 1.62×1.90×1.62 | 10720 | Box | static |  |
-| `Lab_TeleporterMachine` | Işınlanma makinesi, mavi emisyon halkaları. | sketchfab/props/scifi_teleporter_machine/scifi_teleporter_machine.glb | 3.00×2.42×2.59 | 59424 | Mesh×30 | static | Bölüm sonu çıkışı adayı, 59k tris |
+| `Lab_TeleporterMachine` | Işınlanma makinesi, mavi emisyon halkaları. | sketchfab/props/scifi_teleporter_machine/scifi_teleporter_machine.glb | 3.00×2.42×2.59 | 59424 | Box×30 | static | Bölüm sonu çıkışı adayı, 59k tris |
 | `Lab_Terminal_Laptop` | Holografik ekranlı katlanır terminal. | sketchfab/props/sci-fi-computers-pack/source/SciFi_Computers.fbx | 0.57×0.35×0.54 | 2060 | Box | static | Ölçek ×0,1; şifre ipucu |
 | `Lab_Terminal_Monitor` | Klavyeli masaüstü terminal. | sketchfab/props/sci-fi-computers-pack/source/SciFi_Computers.fbx | 0.66×0.40×0.62 | 5531 | Box | static | Ölçek ×0,1 |
 | `Lab_TestTubeRack_Empty` | Boş tüp rafı. | sketchfab/props/test-tube-mutations/source/Phials_Collection.fbx | 0.36×0.20×0.13 | 2452 | Box | Grab RB 0,6kg | Socket rafı adayı |
 | `Lab_TestTubeRack_Full` | Dolu tüp rafı (renkli serumlar). | sketchfab/props/test-tube-mutations/source/Phials_Collection.fbx | 0.36×0.27×0.13 | 14964 | Box | Grab RB 1,2kg | 15k tris |
+| `Lab_VaccineBooth` | Aşı kabini / kiosk, tabela, boru ve uyduyla tam hâli (5 × 6,3 × 8,7 m, kapı 2,5 m). | fab/props/futuristic-vaccine-booth/source/Vaccine_Booth.fbx | 5.02×7.20×8.72 | 71359 | Mesh×14 | static | 71k tris; MeshCollider (bina ölçeği) |
+| `Lab_VaccineBooth_Body` | Aşı kabininin gövdesi ve tabelası. | fab/props/futuristic-vaccine-booth/source/Vaccine_Booth.fbx | 5.02×6.27×8.69 | 5293 | Mesh×2 | static | 5k tris; MeshCollider; tam prefab'la aynı orijin |
 | `Lab_WH_Fusebox01` | Duvar sigorta kutusu + boru hattı. | SciFi Warehouse Kit/…/Structures/Structure Props/Fusebox 01.prefab | 0.18×2.24×0.64 | 440 | Box | static | Güç ve devre bulmacası |
 | `Lab_WH_Fusebox02` | Duvar sigorta kutusu, ikinci tip. | SciFi Warehouse Kit/…/Structures/Structure Props/Fusebox 02.prefab | 0.22×2.15×0.49 | 236 | Box | static | Güç ve devre bulmacası |
 
-## Prop (66)
+## Prop (68)
 
 | Prefab | Açıklama | Kaynak | Boyut (m) | Tris | Collider | Etkileşim | Not |
 |---|---|---|---|---|---|---|---|
@@ -57,6 +60,7 @@ Kütleler tahmindir, **teyit bekliyor** (25 kg yük bulmacası için önemli).
 | `Prop_Barrel_SciFi_B` | Basit kahverengi varil. | sketchfab/props/sci-fi-barrels-pack/source/barrel_3_4_export_2.fbx | 0.48×0.90×0.48 | 256 | Box | RB 30kg | 256 tris |
 | `Prop_Barrel_SciFi_C` | Mavi pencereli basınçlı varil. | sketchfab/props/sci-fi-barrels-pack/source/barrel_3_4_export_2.fbx | 0.77×0.93×0.77 | 4698 | Box | RB 40kg | Mavi cam + emisyon |
 | `Prop_Barrel_SciFi_D` | Mavi basınçlı varil, sade form. | sketchfab/props/sci-fi-barrels-pack/source/barrel_3_4_export_2.fbx | 0.77×0.93×0.77 | 2252 | Box | RB 40kg |  |
+| `Prop_BatteryUnit_SciFi` | Işıklı sci-fi batarya ünitesi (0,6 m). | fab/light/SciFiLightPack/…/P_Sci_Fi_Battery_Unit.prefab | 0.61×0.41×0.32 | 1914 | Box |  | Bulmaca parçası adayı |
 | `Prop_Book_BurningChrome` | 'Burning Chrome' kitabı. | sketchfab/props/william_gibson_book_burning_chrome/william_gibson_book_burning_chrome.glb | 0.15×0.23×0.04 | 100000 | Box | Grab RB 0,3kg | 100k tris (decimate adayı); şifre ipucu |
 | `Prop_Cables_FloorLoop` | Zeminde kıvrılan ışıklı kablo demeti (6 m). | sketchfab/props/sci-fi_cablespipes/sci-fi_cablespipes.glb | 5.91×0.59×6.08 | 394196 |  | static | **394k tris**; collider yok |
 | `Prop_CorridorB_Block_Large` | Corridor B zemin altı makine primitifi (tank / blok). | cgtrader/environments/SciFi_Corridor_B/Sci Fi Corridor_Fbx/Sci Fi Corridor.fbx | 1.19×0.50×1.16 | 228 | Box | static | Texture'sız, Shared materyal |
@@ -87,21 +91,22 @@ Kütleler tahmindir, **teyit bekliyor** (25 kg yük bulmacası için önemli).
 | `Prop_ManholeCover_Concrete_B` | Beton rögar kapağı, ikinci desen. | sketchfab/props/lowpoly-realistic-manhole-vent-set/source/manhole.glb | 0.24×0.01×0.24 | 2164 | Box | static |  |
 | `Prop_ManholeCover_Round` | Yuvarlak döküm rögar kapağı. | sketchfab/props/lowpoly-realistic-manhole-vent-set/source/manhole.glb | 0.26×0.01×0.26 | 1012 | Box | static |  |
 | `Prop_ManholeCover_Square` | Kare ızgara kapak. | sketchfab/props/lowpoly-realistic-manhole-vent-set/source/manhole.glb | 0.35×0.03×0.35 | 5510 | Box | static |  |
-| `Prop_Modular_Crate_A` | Modular Pack uzun kasa. | Sci Fi Modular Pack/…/Box1.prefab | 1.30×0.75×0.73 | 184 | Box | RB 20kg | Paket pivotu (merkez) |
-| `Prop_Modular_Crate_B` | Modular Pack detaylı kasa. | Sci Fi Modular Pack/…/Box3.prefab | 0.83×0.65×0.67 | 11510 | Box | RB 15kg | 11k tris, paket pivotu |
+| `Prop_Modular_Crate_A` | Modular Pack uzun kasa. | Sci Fi Modular Pack/Models/Box1.fbx | 1.49×0.75×1.29 | 184 | Box |  | Paket pivotu (merkez) |
+| `Prop_Modular_Crate_B` | Modular Pack detaylı kasa. | Sci Fi Modular Pack/Models/Box3.fbx | 0.83×0.65×0.67 | 11510 | Box |  | 11k tris, paket pivotu |
 | `Prop_Scientist_Body` | Bilim insanı karakteri (T-pose, rig'li). | sketchfab/props/scientist/scientist.glb | 1.22×1.80×0.41 | 5790 | Box |  | Ölçek ×0,285; NPC / ceset, animasyon yok |
 | `Prop_Statue_Giant` | Dev taş heykel (6,1 m), tema dışı. | sketchfab/props/giant_scifi_statue/giant_scifi_statue.glb | 3.64×6.11×2.71 | 399778 | Box | static | **400k tris**; glTF materyal |
 | `Prop_Tram_SciFi` | Sci-fi tram vagonu, detay katmanıyla (21 m). | sketchfab/props/science_fiction_tram__train/science_fiction_tram__train.glb | 21.41×10.76×1.18 | 642675 | Box | static | **643k tris**; genişlik 1,2 m çıkıyor, ölçek **belirsiz** |
 | `Prop_Tram_SciFi_Body` | Tram vagonu gövdesi, detay katmanı olmadan. | sketchfab/props/science_fiction_tram__train/science_fiction_tram__train.glb | 20.78×3.02×1.17 | 71762 | Box | static | 72k tris; uzak plan için |
 | `Prop_UtilityCube` | Kırmızı halkalı enerji küpü (0,47 m). | sketchfab/props/sci-fi_utility_cube/sci-fi_utility_cube.glb | 0.47×0.47×0.47 | 19989 | Box | Grab RB 8kg | 8 kg; güç hücresi / socket |
+| `Prop_VaccineBooth_Satellite` | Kabinin çatısındaki uydu anteni ve kablo kutusu. | fab/props/futuristic-vaccine-booth/source/Vaccine_Booth.fbx | 0.29×1.74×0.85 | 25862 | Box | static | Ortak orijin (çatı yüksekliğinde) |
 | `Prop_VentGrate_Floor` | Zemin havalandırma ızgarası. | sketchfab/props/lowpoly-realistic-manhole-vent-set/source/manhole.glb | 0.36×0.01×0.16 | 956 | Box | static |  |
-| `Prop_WH_Barrel` | Warehouse metal varil. | SciFi Warehouse Kit/…/Props/Crates Barrels Pallets/Barrel.prefab | 0.88×1.23×0.88 | 496 | Mesh | RB 35kg |  |
-| `Prop_WH_Cart` | Tekerlekli yük arabası. | SciFi Warehouse Kit/…/Props/Misc Props/Cart.prefab | 1.40×1.00×0.97 | 610 | Mesh | RB 30kg |  |
+| `Prop_WH_Barrel` | Warehouse metal varil. | SciFi Warehouse Kit/…/Props/Crates Barrels Pallets/Barrel.prefab | 0.88×1.23×0.88 | 496 | Box | RB 35kg |  |
+| `Prop_WH_Cart` | Tekerlekli yük arabası. | SciFi Warehouse Kit/…/Props/Misc Props/Cart.prefab | 1.40×1.00×0.97 | 610 | Box | RB 30kg |  |
 | `Prop_WH_Crate_Long` | Uzun ahşap/metal kasa. | SciFi Warehouse Kit/…/Props/Crates Barrels Pallets/Crate Long.prefab | 0.64×0.60×1.27 | 300 | Box | RB 20kg |  |
 | `Prop_WH_Crate_Short` | Kısa kasa. | SciFi Warehouse Kit/…/Props/Crates Barrels Pallets/Crate Short.prefab | 0.67×0.60×0.67 | 188 | Box | RB 10kg |  |
 | `Prop_WH_GarbageBin` | Çöp kutusu. | SciFi Warehouse Kit/…/Props/Misc Props/Garbage Bin.prefab | 0.55×1.06×0.55 | 196 | Box | RB 8kg |  |
 | `Prop_WH_Pallet` | Boş palet. | SciFi Warehouse Kit/…/Props/Crates Barrels Pallets/Pallet.prefab | 1.56×0.20×1.52 | 392 | Box | RB 20kg |  |
-| `Prop_WH_PalletStack01` | Yüklü palet istifi. | SciFi Warehouse Kit/…/Props/Crates Barrels Pallets/Pallet Variations/Pallet Variation 01.prefab | 1.56×1.40×1.58 | 1076 | Box×2,Mesh | static | Statik dekor |
+| `Prop_WH_PalletStack01` | Yüklü palet istifi. | SciFi Warehouse Kit/…/Props/Crates Barrels Pallets/Pallet Variations/Pallet Variation 01.prefab | 1.56×1.40×1.58 | 1076 | Box×3 | static | Statik dekor |
 | `Prop_WH_PalletStack02` | Yüklü palet istifi. | SciFi Warehouse Kit/…/Props/Crates Barrels Pallets/Pallet Variations/Pallet Variation 02.prefab | 1.62×1.38×1.52 | 1376 | Box×4 | static | Statik dekor |
 | `Prop_WH_PalletStack03` | Yüklü palet istifi. | SciFi Warehouse Kit/…/Props/Crates Barrels Pallets/Pallet Variations/Pallet Variation 03.prefab | 1.56×0.86×1.52 | 800 | Box×4 | static | Statik dekor |
 | `Prop_WH_PalletStack04` | Yüklü palet istifi. | SciFi Warehouse Kit/…/Props/Crates Barrels Pallets/Pallet Variations/Pallet Variation 04.prefab | 1.58×1.41×1.52 | 1272 | Box×4 | static | Statik dekor |
@@ -110,13 +115,13 @@ Kütleler tahmindir, **teyit bekliyor** (25 kg yük bulmacası için önemli).
 | `Prop_WH_PalletStack07` | Yüklü palet istifi. | SciFi Warehouse Kit/…/Props/Crates Barrels Pallets/Pallet Variations/Pallet Variation 07.prefab | 1.56×1.40×1.52 | 1068 | Box×4 | static | Statik dekor |
 | `Prop_WH_PalletStack08` | Yüklü palet istifi. | SciFi Warehouse Kit/…/Props/Crates Barrels Pallets/Pallet Variations/Pallet Variation 08.prefab | 1.72×0.78×1.52 | 1568 | Box×4 | static | Statik dekor |
 | `Prop_WH_PalletStack09` | Yüklü palet istifi. | SciFi Warehouse Kit/…/Props/Crates Barrels Pallets/Pallet Variations/Pallet Variation 09.prefab | 1.63×0.80×1.60 | 1568 | Box×4 | static | Statik dekor |
-| `Prop_WH_SecurityCam` | Duvar güvenlik kamerası. | SciFi Warehouse Kit/…/Props/Misc Props/Security Cam.prefab | 0.39×0.26×0.32 | 410 |  | static | Collider yok |
-| `Prop_WH_ShelfStocked01` | Yüklü endüstriyel raf (6,3 m). | SciFi Warehouse Kit/…/Props/Shelves/Shelf Variation 01.prefab | 6.27×5.03×1.95 | 12156 | Box×3,Mesh×3 | static | Statik, 11-14k tris |
+| `Prop_WH_SecurityCam` | Duvar güvenlik kamerası. | SciFi Warehouse Kit/…/Props/Misc Props/Security Cam.prefab | 0.39×0.26×0.32 | 410 | Box | static | Collider yok |
+| `Prop_WH_ShelfStocked01` | Yüklü endüstriyel raf (6,3 m). | SciFi Warehouse Kit/…/Props/Shelves/Shelf Variation 01.prefab | 6.27×5.03×1.95 | 12156 | Box×6 | static | Statik, 11-14k tris |
 | `Prop_WH_ShelfStocked02` | Yüklü endüstriyel raf (6,3 m). | SciFi Warehouse Kit/…/Props/Shelves/Shelf Variation 02.prefab | 6.27×5.01×1.75 | 11580 | Box×42 | static | Statik, 11-14k tris |
-| `Prop_WH_ShelfStocked03` | Yüklü endüstriyel raf (6,3 m). | SciFi Warehouse Kit/…/Props/Shelves/Shelf Variation 03.prefab | 6.27×4.93×1.74 | 14384 | Box×49,Mesh×3 | static | Statik, 11-14k tris |
-| `Prop_WH_ShelfStocked04` | Yüklü endüstriyel raf (6,3 m). | SciFi Warehouse Kit/…/Props/Shelves/Shelf Variation 04.prefab | 6.27×4.93×2.16 | 11144 | Box×29,Mesh×6 | static | Statik, 11-14k tris |
-| `Prop_WH_ShelfStocked05` | Yüklü endüstriyel raf (6,3 m). | SciFi Warehouse Kit/…/Props/Shelves/Shelf Variation 05.prefab | 6.27×4.93×1.74 | 11704 | Box×33,Mesh×3 | static | Statik, 11-14k tris |
-| `Prop_WH_ShelfStocked06` | Yüklü endüstriyel raf (6,3 m). | SciFi Warehouse Kit/…/Props/Shelves/Shelf Variation 06.prefab | 6.27×4.93×2.09 | 12264 | Box×40,Mesh×3 | static | Statik, 11-14k tris |
+| `Prop_WH_ShelfStocked03` | Yüklü endüstriyel raf (6,3 m). | SciFi Warehouse Kit/…/Props/Shelves/Shelf Variation 03.prefab | 6.27×4.93×1.74 | 14384 | Box×52 | static | Statik, 11-14k tris |
+| `Prop_WH_ShelfStocked04` | Yüklü endüstriyel raf (6,3 m). | SciFi Warehouse Kit/…/Props/Shelves/Shelf Variation 04.prefab | 6.27×4.93×2.16 | 11144 | Box×35 | static | Statik, 11-14k tris |
+| `Prop_WH_ShelfStocked05` | Yüklü endüstriyel raf (6,3 m). | SciFi Warehouse Kit/…/Props/Shelves/Shelf Variation 05.prefab | 6.27×4.93×1.74 | 11704 | Box×36 | static | Statik, 11-14k tris |
+| `Prop_WH_ShelfStocked06` | Yüklü endüstriyel raf (6,3 m). | SciFi Warehouse Kit/…/Props/Shelves/Shelf Variation 06.prefab | 6.27×4.93×2.09 | 12264 | Box×43 | static | Statik, 11-14k tris |
 | `Prop_WH_ShelvesEmpty` | Boş endüstriyel raf (6,3 m). | SciFi Warehouse Kit/…/Props/Shelves/Shelves Empty.prefab | 6.27×4.93×1.74 | 920 | Box×4 | static |  |
 
 ## Tool (3)
@@ -127,17 +132,32 @@ Kütleler tahmindir, **teyit bekliyor** (25 kg yük bulmacası için önemli).
 | `Tool_Handgun_Pestilence` | Retro sci-fi tabanca (30 parça). | sketchfab/props/pestilence-retro-sci-fi-handgun/source/LowPoly_Explode.fbx | 0.38×0.25×0.12 | 12184 | Box | Grab RB 1,2kg | Gravity gun gövdesi adayı |
 | `Tool_Pistol_Retro` | Retro uzay tabancası. | sketchfab/props/low-poly-retro-style-sci-fil-space-pistol/source/pistol.fbx | 0.06×0.13×0.22 | 22523 | Box | Grab RB 0,9kg | Gravity gun gövdesi adayı |
 
-## Light (7)
+## Light (22)
 
 | Prefab | Açıklama | Kaynak | Boyut (m) | Tris | Collider | Etkileşim | Not |
 |---|---|---|---|---|---|---|---|
+| `Light_Baseboard` | Sci-fi light pack armatürü (URP/Lit, emisyonlu) + sıcak beyaz Point Light. | fab/light/SciFiLightPack/…/P_Sci_Fi_Linear_Baseboard_Light.prefab | 0.46×0.10×0.12 | 468 | Box | static | Paket varyantı; ışık şiddeti / menzili Aşama 2'de ayarlanacak; Light |
+| `Light_Beacon_Linear_Hanging` | Sci-fi light pack armatürü (URP/Lit, emisyonlu) + sıcak beyaz Point Light. | fab/light/SciFiLightPack/…/P_Sci_Fi_Heavy_Duty_Linear_Beacon.prefab | 1.03×0.37×0.07 | 342 | Box | static | Paket varyantı; ışık şiddeti / menzili Aşama 2'de ayarlanacak; Light |
+| `Light_Bollard` | Sci-fi light pack armatürü (URP/Lit, emisyonlu) + sıcak beyaz Point Light. | fab/light/SciFiLightPack/…/P_Sci_Fi_Bollard_Light.prefab | 0.08×0.42×0.08 | 1558 | Box | static | Paket varyantı; ışık şiddeti / menzili Aşama 2'de ayarlanacak; Light |
+| `Light_CeilingBeam_Segmented` | Sci-fi light pack armatürü (URP/Lit, emisyonlu) + sıcak beyaz Point Light. | fab/light/SciFiLightPack/…/P_Segmented_Ceiling_Beam.prefab | 1.36×0.40×0.11 | 336 | Box | static | Paket varyantı; ışık şiddeti / menzili Aşama 2'de ayarlanacak; Light |
+| `Light_CeilingStrip_Corridor` | Sci-fi light pack armatürü (URP/Lit, emisyonlu) + sıcak beyaz Point Light. | fab/light/SciFiLightPack/…/P_Sci_Fi_Corridor_Ceiling_Strip.prefab | 0.92×0.20×0.38 | 1000 | Box | static | Paket varyantı; ışık şiddeti / menzili Aşama 2'de ayarlanacak; Light |
+| `Light_Chevron_Hanging` | Sci-fi light pack armatürü (URP/Lit, emisyonlu) + sıcak beyaz Point Light. | fab/light/SciFiLightPack/…/P_Sci_Fi_Chevron_Luminaire.prefab | 1.13×0.39×0.06 | 396 | Box | static | Paket varyantı; ışık şiddeti / menzili Aşama 2'de ayarlanacak; Light |
 | `Light_CorridorB_CeilingStrip` | Corridor B tavan ışık şeritleri (emisyon). | cgtrader/environments/SciFi_Corridor_B/Sci Fi Corridor_Fbx/Sci Fi Corridor.fbx | 2.57×0.82×13.85 | 2880 |  | static | Light bileşeni yok, emissive |
 | `Light_CorridorB_WallPanels` | Corridor B duvar ışık panelleri (emisyon). | cgtrader/environments/SciFi_Corridor_B/Sci Fi Corridor_Fbx/Sci Fi Corridor.fbx | 1.56×1.69×14.27 | 24288 |  | static | 24k tris, Light bileşeni yok |
-| `Light_Modular_Panel` | Tavan panel armatürü + Spot ışık. | Sci Fi Modular Pack/…/Light1.prefab | 0.64×0.07×0.26 | 4396 |  | static | Light |
-| `Light_Modular_Small` | Küçük armatür + Point ışık. | Sci Fi Modular Pack/…/Light2.prefab | 0.18×0.04×0.30 | 600 |  | static | Light |
+| `Light_Dome` | Sci-fi light pack armatürü (URP/Lit, emisyonlu) + sıcak beyaz Point Light. | fab/light/SciFiLightPack/…/P_Sci_Fi_Dome_Light.prefab | 0.31×0.09×0.31 | 648 | Box | static | Paket varyantı; ışık şiddeti / menzili Aşama 2'de ayarlanacak; Light |
+| `Light_Hub_Hanging` | Sci-fi light pack armatürü (URP/Lit, emisyonlu) + sıcak beyaz Point Light. | fab/light/SciFiLightPack/…/P_Sci_Fi_Hub_Luminaire.prefab | 1.22×0.88×1.11 | 1400 | Box | static | Paket varyantı; ışık şiddeti / menzili Aşama 2'de ayarlanacak; Light |
+| `Light_Louver_Wall` | Sci-fi light pack armatürü (URP/Lit, emisyonlu) + sıcak beyaz Point Light. | fab/light/SciFiLightPack/…/P_Sci_Fi_Louver_Light.prefab | 0.42×0.92×0.04 | 1206 | Box | static | Paket varyantı; ışık şiddeti / menzili Aşama 2'de ayarlanacak; Light |
+| `Light_Modular_Panel` | Tavan panel armatürü + Spot ışık. | Sci Fi Modular Pack/…/Light1.prefab | 0.64×0.07×0.26 | 4396 | Box | static | Light |
+| `Light_Modular_Small` | Küçük armatür + Point ışık. | Sci Fi Modular Pack/…/Light2.prefab | 0.18×0.04×0.30 | 600 | Box | static | Light |
+| `Light_Monolith_Floor` | Sci-fi light pack armatürü (URP/Lit, emisyonlu) + sıcak beyaz Point Light. | fab/light/SciFiLightPack/…/P_Sci_Fi_Monolith_Light.prefab | 0.09×0.40×0.09 | 356 | Box | static | Paket varyantı; ışık şiddeti / menzili Aşama 2'de ayarlanacak; Light |
+| `Light_NeonSign_XFrame` | Sci-fi light pack armatürü (URP/Lit, emisyonlu) + sıcak beyaz Point Light. | fab/light/SciFiLightPack/…/P_Sci_Fi_X_Frame_Neon_Sign.prefab | 0.61×0.61×0.04 | 132 | Box | static | Paket varyantı; ışık şiddeti / menzili Aşama 2'de ayarlanacak; Light |
+| `Light_NeonTube_Suspended` | Sci-fi light pack armatürü (URP/Lit, emisyonlu) + sıcak beyaz Point Light. | fab/light/SciFiLightPack/…/P_Suspended_Neon_Tube.prefab | 1.42×0.37×0.04 | 776 | Box | static | Paket varyantı; ışık şiddeti / menzili Aşama 2'de ayarlanacak; Light |
+| `Light_PatternedWall` | Sci-fi light pack armatürü (URP/Lit, emisyonlu) + sıcak beyaz Point Light. | fab/light/SciFiLightPack/…/P_Sci_Fi_Patterned_Wall_Light.prefab | 0.61×0.33×0.06 | 2284 | Box | static | Paket varyantı; ışık şiddeti / menzili Aşama 2'de ayarlanacak; Light |
+| `Light_Step` | Sci-fi light pack armatürü (URP/Lit, emisyonlu) + sıcak beyaz Point Light. | fab/light/SciFiLightPack/…/P_Sci_Fi_Step_Light.prefab | 0.92×0.11×0.13 | 756 | Box | static | Paket varyantı; ışık şiddeti / menzili Aşama 2'de ayarlanacak; Light |
+| `Light_TriDiamond_Wall` | Sci-fi light pack armatürü (URP/Lit, emisyonlu) + sıcak beyaz Point Light. | fab/light/SciFiLightPack/…/P_Sci_Fi_Tri_Diamond_Wall_Light.prefab | 0.61×0.45×0.01 | 164 | Box | static | Paket varyantı; ışık şiddeti / menzili Aşama 2'de ayarlanacak; Light |
 | `Light_WH_ExitSign` | Acil çıkış tabelası + yeşil Point ışık. | SciFi Warehouse Kit/…/Structures/Structure Props/Exit Sign.prefab | 0.16×0.25×0.60 | 174 | Box | static | Süreli engel / yön gösterme; Light |
-| `Light_WH_Hanging` | Asma endüstriyel lamba + Spot ışık. | SciFi Warehouse Kit/…/Props/Misc Props/Hanging Light.prefab | 0.55×0.95×0.60 | 700 |  | static | Pivot tavanda; Light |
-| `Light_WH_Wall` | Duvar aplik + Spot ışık. | SciFi Warehouse Kit/…/Props/Misc Props/Wall Light.prefab | 0.17×0.73×0.75 | 106 |  | static | Light |
+| `Light_WH_Hanging` | Asma endüstriyel lamba + Spot ışık. | SciFi Warehouse Kit/…/Props/Misc Props/Hanging Light.prefab | 0.55×0.95×0.60 | 700 | Box | static | Pivot tavanda; Light |
+| `Light_WH_Wall` | Duvar aplik + Spot ışık. | SciFi Warehouse Kit/…/Props/Misc Props/Wall Light.prefab | 0.17×0.73×0.75 | 106 | Box | static | Light |
 
 ## Door (19)
 
@@ -191,7 +211,7 @@ Kütleler tahmindir, **teyit bekliyor** (25 kg yük bulmacası için önemli).
 | `FX_Sparks` | Kıvılcım patlamaları. |  | 0.00×0.00×0.00 | 0 |  |  | Sub-emitter; önizlemede görünmedi, **Play Mode'da doğrulanmalı** |
 | `FX_Teleporter_Beam` | Işınlanma huzmesi (mavi emisyon halkaları), mesh tabanlı efekt. | sketchfab/props/scifi_teleporter_machine/scifi_teleporter_machine.glb | 1.25×1.85×1.25 | 8064 |  |  | Açma/kapama için ayrı |
 
-## Structure (130)
+## Structure (131)
 
 | Prefab | Açıklama | Kaynak | Boyut (m) | Tris | Collider | Etkileşim | Not |
 |---|---|---|---|---|---|---|---|
@@ -253,6 +273,7 @@ Kütleler tahmindir, **teyit bekliyor** (25 kg yük bulmacası için önemli).
 | `Structure_Tunnel_Curved90` | Bakım tüneli 90° dönüş. | Survo_Assets/Worn Sci-Fi Horror Tunnel/Models/tunnel_curved_90.fbx | 11.96×3.24×11.93 | 10016 | Mesh | static |  |
 | `Structure_Tunnel_End` | Bakım tüneli kapama ucu. | Survo_Assets/Worn Sci-Fi Horror Tunnel/Models/tunnel_end.fbx | 0.45×3.40×4.00 | 636 | Mesh | static |  |
 | `Structure_Tunnel_Straight` | 8 m düz bakım tüneli (içeriden görülür). | Survo_Assets/Worn Sci-Fi Horror Tunnel/Models/tunnel_straight.fbx | 8.00×3.24×3.95 | 5008 | Mesh | static | Tek yüzlü mesh |
+| `Structure_VaccineBooth_Pipes` | Kabinin dış boruları. | fab/props/futuristic-vaccine-booth/source/Vaccine_Booth.fbx | 0.97×4.62×5.70 | 40204 |  | static | Ortak orijin; collider yok |
 | `Structure_VRLevel_Corridor_Corner` | VR level kitinden L köşe. | fab/environments/sci-fi-level-design/source/VR test.fbx | 6.13×3.00×6.12 | 36332 | Mesh×9 | static | Shared materyal |
 | `Structure_VRLevel_Corridor_Straight` | VR level kitinden düz koridor (4,6 × 3 × 6,1 m). | fab/environments/sci-fi-level-design/source/VR test.fbx | 4.61×3.00×6.09 | 28552 | Mesh×8 | static | Texture eşlemesi **belirsiz**, Shared materyal |
 | `Structure_VRLevel_Corridor_Tee` | VR level kitinden T kavşak. | fab/environments/sci-fi-level-design/source/VR test.fbx | 7.63×3.00×6.12 | 41666 | Mesh×8 | static | Shared materyal |
