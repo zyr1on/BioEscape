@@ -6,7 +6,7 @@ Warehouse `WH` ve Modular prefab'ları paket prefab'ının **varyantıdır** (pa
 Kütleler tahmindir, **teyit bekliyor** (25 kg yük bulmacası için önemli).
 Önizleme: `Assets/Scenes/Sandbox/ArchiveGallery.unity`
 
-## Lab (25)
+## Lab (37)
 
 | Prefab | Açıklama | Kaynak | Boyut (m) | Tris | Collider | Etkileşim | Not |
 |---|---|---|---|---|---|---|---|
@@ -25,6 +25,18 @@ Kütleler tahmindir, **teyit bekliyor** (25 kg yük bulmacası için önemli).
 | `Lab_Phial_Marsupial` | Etiketli tüp seti (yatık, 'Marsupial'). | sketchfab/props/test-tube-mutations/source/Phials_Collection.fbx | 0.20×0.05×0.14 | 1080 | Box | Grab RB 0,08kg |  |
 | `Lab_Phial_Telekinesis` | Etiketli serum tüpü 'Telekinesis'. | sketchfab/props/test-tube-mutations/source/Phials_Collection.fbx | 0.04×0.21×0.04 | 1080 | Box | Grab RB 0,08kg | Kimya bulmacası |
 | `Lab_Phial_Telepathy` | Etiketli serum tüpü 'Telepathy'. | sketchfab/props/test-tube-mutations/source/Phials_Collection.fbx | 0.04×0.21×0.04 | 1080 | Box | Grab RB 0,08kg | Kimya bulmacası |
+| `Lab_SciFi_Device` | Ağır sanayi tipi sci-fi cihaz (motor, hareketli parçalar, ekran). | sketchfab/props/sci-fi-device/source/USED SCI FI DEVICE.fbx | 2.10×2.02×0.57 | 698914 | Box | static | **699k tris**: VR için decimate gerekir; proje materyalleri (4K kaynak, 2K paket) |
+| `Lab_SciFi_Device_Motor` | Cihazın motor ünitesi tek başına. | sketchfab/props/sci-fi-device/source/USED SCI FI DEVICE.fbx | 0.94×0.94×0.57 | 6072 | Box | static | 6k tris |
+| `Lab_SciLab_Cabinet_Tall` | Uzun numune dolabı (4 m, camlı bölmeler). | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 2.08×3.99×1.73 | 22044 | Box | static | 22k tris |
+| `Lab_SciLab_Cabinet_Wall` | Cam kapaklı dar duvar dolabı. | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 0.88×2.58×2.08 | 2016 | Box | static |  |
+| `Lab_SciLab_ContainmentTube` | Mavi sıvılı büyük muhafaza tüpü ve taban plakası. | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 4.00×3.93×4.00 | 17728 | Mesh×3 | static | 4 × 4 m taban |
+| `Lab_SciLab_ControlStation` | Duvar paneli + yeşil ekranlı kontrol konsolu. | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 1.42×2.50×4.22 | 31665 | Mesh×2 | static | 31k tris; bulmaca terminali adayı |
+| `Lab_SciLab_InfoStand` | Ayaklı bilgi panosu. | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 0.45×1.23×0.61 | 4306 | Box | static |  |
+| `Lab_SciLab_Jar_Large` | Büyük numune kavanozu. | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 0.33×0.48×0.33 | 12480 | Box | static | Kavrama eklenmedi |
+| `Lab_SciLab_Jar_Small` | Küçük numune kavanozu. | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 0.12×0.23×0.12 | 2560 | Box | static | Kavrama eklenmedi |
+| `Lab_SciLab_PipeMachine_Back` | Duvara yaslı boru kolonu (arka). | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 0.55×2.80×2.62 | 10148 | Box | static |  |
+| `Lab_SciLab_PipeMachine_Front` | Boru ve valfli makine ünitesi (ön). | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 1.10×1.44×2.83 | 16580 | Box | static |  |
+| `Lab_SciLab_Table` | Lab masası, üstünde cam vitrin. | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 2.65×1.22×1.49 | 7108 | Box | static |  |
 | `Lab_Teleporter_Base` | Işınlanma makinesinin taban platformu ve kelepçeleri. | sketchfab/props/scifi_teleporter_machine/scifi_teleporter_machine.glb | 3.00×0.38×2.59 | 8144 | Mesh×17 | static | Parçalar ortak orijinde |
 | `Lab_Teleporter_PowerCoil` | Üstteki güç bobini (halkalar + kırmızı çekirdek). | sketchfab/props/scifi_teleporter_machine/scifi_teleporter_machine.glb | 1.70×0.32×1.70 | 32496 | Box |  | 32k tris; ayrı döndürülebilir |
 | `Lab_Teleporter_Sensors` | Işınlanma makinesinin sensör direkleri. | sketchfab/props/scifi_teleporter_machine/scifi_teleporter_machine.glb | 1.62×1.90×1.62 | 10720 | Box | static |  |
@@ -36,15 +48,17 @@ Kütleler tahmindir, **teyit bekliyor** (25 kg yük bulmacası için önemli).
 | `Lab_WH_Fusebox01` | Duvar sigorta kutusu + boru hattı. | SciFi Warehouse Kit/…/Structures/Structure Props/Fusebox 01.prefab | 0.18×2.24×0.64 | 440 | Box | static | Güç ve devre bulmacası |
 | `Lab_WH_Fusebox02` | Duvar sigorta kutusu, ikinci tip. | SciFi Warehouse Kit/…/Structures/Structure Props/Fusebox 02.prefab | 0.22×2.15×0.49 | 236 | Box | static | Güç ve devre bulmacası |
 
-## Prop (61)
+## Prop (66)
 
 | Prefab | Açıklama | Kaynak | Boyut (m) | Tris | Collider | Etkileşim | Not |
 |---|---|---|---|---|---|---|---|
+| `Prop_ACUnit_SciFi` | Paslı sci-fi klima / jeneratör ünitesi. | sketchfab/props/sci-fi_ac_unit_gameready/sci-fi_ac_unit_gameready.glb | 1.24×1.55×0.89 | 251094 | Box | static | **251k tris** |
 | `Prop_Barrel_SciFi_A` | Turuncu ışıklı kimyasal varil. | sketchfab/props/sci-fi-barrels-pack/source/barrel_3_4_export_2.fbx | 0.69×0.98×0.76 | 4528 | Box | RB 40kg | Ölçek ×0,3 |
 | `Prop_Barrel_SciFi_B` | Basit kahverengi varil. | sketchfab/props/sci-fi-barrels-pack/source/barrel_3_4_export_2.fbx | 0.48×0.90×0.48 | 256 | Box | RB 30kg | 256 tris |
 | `Prop_Barrel_SciFi_C` | Mavi pencereli basınçlı varil. | sketchfab/props/sci-fi-barrels-pack/source/barrel_3_4_export_2.fbx | 0.77×0.93×0.77 | 4698 | Box | RB 40kg | Mavi cam + emisyon |
 | `Prop_Barrel_SciFi_D` | Mavi basınçlı varil, sade form. | sketchfab/props/sci-fi-barrels-pack/source/barrel_3_4_export_2.fbx | 0.77×0.93×0.77 | 2252 | Box | RB 40kg |  |
 | `Prop_Book_BurningChrome` | 'Burning Chrome' kitabı. | sketchfab/props/william_gibson_book_burning_chrome/william_gibson_book_burning_chrome.glb | 0.15×0.23×0.04 | 100000 | Box | Grab RB 0,3kg | 100k tris (decimate adayı); şifre ipucu |
+| `Prop_Cables_FloorLoop` | Zeminde kıvrılan ışıklı kablo demeti (6 m). | sketchfab/props/sci-fi_cablespipes/sci-fi_cablespipes.glb | 5.91×0.59×6.08 | 394196 |  | static | **394k tris**; collider yok |
 | `Prop_CorridorB_Block_Large` | Corridor B zemin altı makine primitifi (tank / blok). | cgtrader/environments/SciFi_Corridor_B/Sci Fi Corridor_Fbx/Sci Fi Corridor.fbx | 1.19×0.50×1.16 | 228 | Box | static | Texture'sız, Shared materyal |
 | `Prop_CorridorB_Block_Medium` | Corridor B zemin altı makine primitifi (tank / blok). | cgtrader/environments/SciFi_Corridor_B/Sci Fi Corridor_Fbx/Sci Fi Corridor.fbx | 0.62×0.39×0.75 | 228 | Box | static | Texture'sız, Shared materyal |
 | `Prop_CorridorB_Block_Small` | Corridor B zemin altı makine primitifi (tank / blok). | cgtrader/environments/SciFi_Corridor_B/Sci Fi Corridor_Fbx/Sci Fi Corridor.fbx | 0.52×0.26×0.43 | 228 | Box | static | Texture'sız, Shared materyal |
@@ -76,6 +90,9 @@ Kütleler tahmindir, **teyit bekliyor** (25 kg yük bulmacası için önemli).
 | `Prop_Modular_Crate_A` | Modular Pack uzun kasa. | Sci Fi Modular Pack/…/Box1.prefab | 1.30×0.75×0.73 | 184 | Box | RB 20kg | Paket pivotu (merkez) |
 | `Prop_Modular_Crate_B` | Modular Pack detaylı kasa. | Sci Fi Modular Pack/…/Box3.prefab | 0.83×0.65×0.67 | 11510 | Box | RB 15kg | 11k tris, paket pivotu |
 | `Prop_Scientist_Body` | Bilim insanı karakteri (T-pose, rig'li). | sketchfab/props/scientist/scientist.glb | 1.22×1.80×0.41 | 5790 | Box |  | Ölçek ×0,285; NPC / ceset, animasyon yok |
+| `Prop_Statue_Giant` | Dev taş heykel (6,1 m), tema dışı. | sketchfab/props/giant_scifi_statue/giant_scifi_statue.glb | 3.64×6.11×2.71 | 399778 | Box | static | **400k tris**; glTF materyal |
+| `Prop_Tram_SciFi` | Sci-fi tram vagonu, detay katmanıyla (21 m). | sketchfab/props/science_fiction_tram__train/science_fiction_tram__train.glb | 21.41×10.76×1.18 | 642675 | Box | static | **643k tris**; genişlik 1,2 m çıkıyor, ölçek **belirsiz** |
+| `Prop_Tram_SciFi_Body` | Tram vagonu gövdesi, detay katmanı olmadan. | sketchfab/props/science_fiction_tram__train/science_fiction_tram__train.glb | 20.78×3.02×1.17 | 71762 | Box | static | 72k tris; uzak plan için |
 | `Prop_UtilityCube` | Kırmızı halkalı enerji küpü (0,47 m). | sketchfab/props/sci-fi_utility_cube/sci-fi_utility_cube.glb | 0.47×0.47×0.47 | 19989 | Box | Grab RB 8kg | 8 kg; güç hücresi / socket |
 | `Prop_VentGrate_Floor` | Zemin havalandırma ızgarası. | sketchfab/props/lowpoly-realistic-manhole-vent-set/source/manhole.glb | 0.36×0.01×0.16 | 956 | Box | static |  |
 | `Prop_WH_Barrel` | Warehouse metal varil. | SciFi Warehouse Kit/…/Props/Crates Barrels Pallets/Barrel.prefab | 0.88×1.23×0.88 | 496 | Mesh | RB 35kg |  |
@@ -122,7 +139,7 @@ Kütleler tahmindir, **teyit bekliyor** (25 kg yük bulmacası için önemli).
 | `Light_WH_Hanging` | Asma endüstriyel lamba + Spot ışık. | SciFi Warehouse Kit/…/Props/Misc Props/Hanging Light.prefab | 0.55×0.95×0.60 | 700 |  | static | Pivot tavanda; Light |
 | `Light_WH_Wall` | Duvar aplik + Spot ışık. | SciFi Warehouse Kit/…/Props/Misc Props/Wall Light.prefab | 0.17×0.73×0.75 | 106 |  | static | Light |
 
-## Door (17)
+## Door (19)
 
 | Prefab | Açıklama | Kaynak | Boyut (m) | Tris | Collider | Etkileşim | Not |
 |---|---|---|---|---|---|---|---|
@@ -139,6 +156,8 @@ Kütleler tahmindir, **teyit bekliyor** (25 kg yük bulmacası için önemli).
 | `Door_Modular_ProfileDoor` | 3 m'lik koridor profiline oturan kapılı geçiş modülü. | Sci Fi Modular Pack/…/Starter/ProfileDoor.prefab | 3.00×3.00×1.05 | 30660 | Mesh×6 | static | 30k tris; Light |
 | `Door_Modular_WallDoor` | Kapı boşluklu duvar modülü (2,8 m). | Sci Fi Modular Pack/…/WallDoor.prefab | 2.80×2.80×1.00 | 9440 | Mesh | static | 9k tris |
 | `Door_SciFi_Panel_Static` | Işıklı panel kapı (2,5 × 2,6 m), çerçeveli tek parça. | sketchfab/props/sci-fi-wall/source/sci-fi door.fbx | 2.54×2.59×0.05 | 5984 | Box | static | Kanat ayrı değil; kaynak adı 'sci-fi door', ölçek ×0,3 |
+| `Door_SciLab_Main` | Lab odasının büyük ana kapısı (4,7 × 3 m, 07 yazılı). | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 4.72×3.04×0.50 | 19964 | Box |  | Kanat tek parça; animasyon için pivot ayarı gerekir; ortak orijin |
+| `Door_VRLevel_Gate` | VR level kitinden kapı çerçevesi. | fab/environments/sci-fi-level-design/source/VR test.fbx | 5.31×3.14×1.64 | 2004 | Box | static | Kanat yok |
 | `Door_WH_WallBayDoor` | Warehouse büyük yük (bay) kapılı duvar. | SciFi Warehouse Kit/…/Structures/Walls/Wall BayDoor.prefab | 1.25×10.00×6.00 | 598 | Box×3 | static | Kanat ayrı değil |
 | `Door_WH_WallDoor` | Warehouse kapı boşluklu duvar (açık geçiş). | SciFi Warehouse Kit/…/Structures/Walls/Wall Door.prefab | 0.40×10.00×6.00 | 288 | Mesh,Box×4 | static |  |
 | `Door_WH_WallDoor02` | Warehouse kapı boşluklu duvar, ikinci çerçeve tipi. | SciFi Warehouse Kit/…/Structures/Walls/Wall Door 02.prefab | 0.40×10.00×6.00 | 302 | Box | static |  |
@@ -172,7 +191,7 @@ Kütleler tahmindir, **teyit bekliyor** (25 kg yük bulmacası için önemli).
 | `FX_Sparks` | Kıvılcım patlamaları. |  | 0.00×0.00×0.00 | 0 |  |  | Sub-emitter; önizlemede görünmedi, **Play Mode'da doğrulanmalı** |
 | `FX_Teleporter_Beam` | Işınlanma huzmesi (mavi emisyon halkaları), mesh tabanlı efekt. | sketchfab/props/scifi_teleporter_machine/scifi_teleporter_machine.glb | 1.25×1.85×1.25 | 8064 |  |  | Açma/kapama için ayrı |
 
-## Structure (113)
+## Structure (130)
 
 | Prefab | Açıklama | Kaynak | Boyut (m) | Tris | Collider | Etkileşim | Not |
 |---|---|---|---|---|---|---|---|
@@ -183,6 +202,11 @@ Kütleler tahmindir, **teyit bekliyor** (25 kg yük bulmacası için önemli).
 | `Structure_Corridor_RibbedRust` | Turuncu kaburgalı paslı koridor (15 m, tek parça). | fab/environments/sci_fi_corridor_texturing_challenge/sci_fi_corridor_texturing_challenge.glb | 15.01×3.27×3.16 | 125571 | Mesh×3 | static | 125k tris, ölçek ×0,025 (**belirsiz**) |
 | `Structure_Corridor_RibbedRust_PartA` | Paslı koridorun birinci gövde parçası. | fab/environments/sci_fi_corridor_texturing_challenge/sci_fi_corridor_texturing_challenge.glb | 15.01×3.27×3.16 | 68886 | Mesh | static | 69k tris; parçaların ayrımı **belirsiz** (iki gövde aynı hacmi kaplıyor) |
 | `Structure_Corridor_RibbedRust_PartB` | Paslı koridorun ikinci gövde parçası. | fab/environments/sci_fi_corridor_texturing_challenge/sci_fi_corridor_texturing_challenge.glb | 14.76×3.26×3.14 | 56529 | Mesh | static | 57k tris |
+| `Structure_CorridorA_CeilingPipes` | Corridor A tavan boruları ve silindirleri. | cgtrader/environments/SciFi_Corridor_A/Sci Fi Corridor_Fbx/Sci Fi Corridor.fbx | 4.59×0.15×3.49 | 17264 |  | static | Ortak orijin; collider yok |
+| `Structure_CorridorA_Floor` | Corridor A zemin plakası. | cgtrader/environments/SciFi_Corridor_A/Sci Fi Corridor_Fbx/Sci Fi Corridor.fbx | 3.90×0.01×3.50 | 3364 | Mesh | static | Ortak orijin |
+| `Structure_CorridorA_Segment` | Corridor A modülü (4,6 × 3 × 3,84 m), uç uca dizilir. | cgtrader/environments/SciFi_Corridor_A/Sci Fi Corridor_Fbx/Sci Fi Corridor.fbx | 4.61×2.97×3.84 | 76550 | Mesh×10 | static | 77k tris; texture'sız gövde Shared materyal |
+| `Structure_CorridorA_Shell` | Corridor A modül iskeleti (çerçeve, ışık şeritleri, sarı şerit). | cgtrader/environments/SciFi_Corridor_A/Sci Fi Corridor_Fbx/Sci Fi Corridor.fbx | 4.61×2.97×3.84 | 8362 | Mesh | static | Segment'le aynı orijin |
+| `Structure_CorridorA_WallPanels` | Corridor A yan duvar panelleri (alt + üst). | cgtrader/environments/SciFi_Corridor_A/Sci Fi Corridor_Fbx/Sci Fi Corridor.fbx | 4.59×2.14×3.44 | 47560 | Mesh×6 | static | Ortak orijin |
 | `Structure_CorridorB_Ceiling` | Corridor B tavanı (fanlı). | cgtrader/environments/SciFi_Corridor_B/Sci Fi Corridor_Fbx/Sci Fi Corridor.fbx | 3.67×0.62×15.04 | 466 | Mesh | static |  |
 | `Structure_CorridorB_Floor` | Corridor B ızgara zemini (15 m). | cgtrader/environments/SciFi_Corridor_B/Sci Fi Corridor_Fbx/Sci Fi Corridor.fbx | 4.41×0.06×15.04 | 26883 | Mesh | static | 27k tris |
 | `Structure_CorridorB_Full` | Cam duvarlı makine koridoru, tüm parçalar (15 m). | cgtrader/environments/SciFi_Corridor_B/Sci Fi Corridor_Fbx/Sci Fi Corridor.fbx | 4.82×2.87×15.04 | 72809 | Mesh×24 | static | Texture'sız, Shared materyaller; ölçek ×0,06 (**belirsiz**) |
@@ -217,11 +241,23 @@ Kütleler tahmindir, **teyit bekliyor** (25 kg yük bulmacası için önemli).
 | `Structure_Modular_WallIntersection1` | Sci Fi Modular Pack 3 m koridor parçası. | Sci Fi Modular Pack/…/WallIntersection1.prefab | 0.30×0.67×0.32 | 284 | Mesh | static | Paket pivotu (merkez) korunur |
 | `Structure_Modular_WallIntersection2` | Sci Fi Modular Pack 3 m koridor parçası. | Sci Fi Modular Pack/…/WallIntersection2.prefab | 0.30×0.68×0.30 | 1452 | Mesh | static | Paket pivotu (merkez) korunur |
 | `Structure_Modular_WallIntersection3` | Sci Fi Modular Pack 3 m koridor parçası. | Sci Fi Modular Pack/…/WallIntersection3.prefab | 0.30×0.68×0.43 | 1456 | Mesh | static | Paket pivotu (merkez) korunur |
+| `Structure_SciLab_Alcove` | Lab odasının boru makinesi nişi (sağ arka). | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 2.10×4.00×4.00 | 2632 | Mesh×2 | static | Ortak orijin |
+| `Structure_SciLab_Ceiling` | Lab odası tavan paneli ve cam ışıklık. | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 14.00×0.65×8.00 | 358 | Mesh×2 | static | Ortak orijin |
+| `Structure_SciLab_Floor` | Lab odası zemini (paneller + karolar). | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 14.00×0.09×8.00 | 12632 | Mesh×2 | static | Oda prefab'ıyla aynı orijin |
+| `Structure_SciLab_GlassPartition` | Cam bölme paneli (2,8 m). | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 0.12×2.78×3.79 | 268 | Box | static | Ortak orijin |
+| `Structure_SciLab_Room` | Sci-fi lab odasının tamamı (14 × 8 m, 4 m tavan, iki yanı açık set). | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 14.16×4.05×8.06 | 179429 | Mesh×29 | static | Gerçek ölçek; glTF materyalleri; 179k tris; Level 1 / 3 için ana oda adayı |
+| `Structure_SciLab_Walls` | Lab odası arka ve sol duvarları (pencere şeritli üst bant). | sketchfab/environments/sci-fi_lab/sci-fi_lab.glb | 14.06×4.00×8.04 | 16940 | Mesh×3 | static | Ortak orijin |
 | `Structure_Train_SciFi` | 19 m sci-fi tren vagonu, dış görünüş. | sketchfab/props/sci-fi_train/sci-fi_train.glb | 19.00×2.95×3.84 | 4056 | Mesh×7 | static | Final kaçış / dekor |
+| `Structure_TramBridge` | Tram köprüsü (91 m), uzak plan dekoru. | sketchfab/props/science_fiction_tramtrain_bridge/science_fiction_tramtrain_bridge.glb | 91.17×32.90×12.88 | 401513 |  | static | **402k tris**; collider yok |
 | `Structure_Tunnel_Curved45` | Bakım tüneli 45° dönüş. | Survo_Assets/Worn Sci-Fi Horror Tunnel/Models/tunnel_curved_45.fbx | 15.49×3.24×9.18 | 10016 | Mesh | static | Survo, FBX'ten (R3) |
 | `Structure_Tunnel_Curved90` | Bakım tüneli 90° dönüş. | Survo_Assets/Worn Sci-Fi Horror Tunnel/Models/tunnel_curved_90.fbx | 11.96×3.24×11.93 | 10016 | Mesh | static |  |
 | `Structure_Tunnel_End` | Bakım tüneli kapama ucu. | Survo_Assets/Worn Sci-Fi Horror Tunnel/Models/tunnel_end.fbx | 0.45×3.40×4.00 | 636 | Mesh | static |  |
 | `Structure_Tunnel_Straight` | 8 m düz bakım tüneli (içeriden görülür). | Survo_Assets/Worn Sci-Fi Horror Tunnel/Models/tunnel_straight.fbx | 8.00×3.24×3.95 | 5008 | Mesh | static | Tek yüzlü mesh |
+| `Structure_VRLevel_Corridor_Corner` | VR level kitinden L köşe. | fab/environments/sci-fi-level-design/source/VR test.fbx | 6.13×3.00×6.12 | 36332 | Mesh×9 | static | Shared materyal |
+| `Structure_VRLevel_Corridor_Straight` | VR level kitinden düz koridor (4,6 × 3 × 6,1 m). | fab/environments/sci-fi-level-design/source/VR test.fbx | 4.61×3.00×6.09 | 28552 | Mesh×8 | static | Texture eşlemesi **belirsiz**, Shared materyal |
+| `Structure_VRLevel_Corridor_Tee` | VR level kitinden T kavşak. | fab/environments/sci-fi-level-design/source/VR test.fbx | 7.63×3.00×6.12 | 41666 | Mesh×8 | static | Shared materyal |
+| `Structure_VRLevel_EndWall` | VR level kitinden koridor kapama duvarı ve konsol. | fab/environments/sci-fi-level-design/source/VR test.fbx | 4.64×3.02×1.14 | 1857 | Mesh×2 | static |  |
+| `Structure_VRLevel_Hall` | VR level kitinden büyük tünel salonu (18,9 m). | fab/environments/sci-fi-level-design/source/VR test.fbx | 7.63×5.49×18.86 | 144452 | Mesh×8 | static | 144k tris |
 | `Structure_WallPanel_001` | 2 × 2 m sarı ışıklı duvar paneli (CC0). | sketchfab/props/free-scifi-panel-001-public-domain-cc0/source/SciFi_Panel_001.fbx | 2.00×2.00×0.27 | 3180 | Box | static | Texture'sız, Shared materyal |
 | `Structure_WallPanel_006` | 2 × 2 m camlı duvar modülü (CC0). | sketchfab/props/free-sci-fi-panel-006-public-domain-cc0/source/SciFi_panel_006.fbx | 0.70×2.00×2.00 | 7000 | Box | static | Texture'sız, Shared materyal |
 | `Structure_WH_CatwalkCorner` | Warehouse yürüme yolu / merdiven parçası. | SciFi Warehouse Kit/…/Structures/Catwalk/Catwalk Corner.prefab | 6.00×5.46×6.00 | 1271 | Mesh | static |  |

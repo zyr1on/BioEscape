@@ -75,7 +75,7 @@ namespace BioEscape.EditorTools
                 Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(path)));
                 AssetDatabase.CreateAsset(m, path);
             }
-            else EditorUtility.SetDirty(m);
+            else { EditorUtility.SetDirty(m); AssetDatabase.SaveAssetIfDirty(m); }
             return m;
         }
 

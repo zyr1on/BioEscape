@@ -69,8 +69,16 @@ PrefabInstance:
       value: 87
       objectReference: {fileID: 0}
     - target: {fileID: 7477967184759916841, guid: 74c0dfff25c1f104382fcabf0479898d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7477967184759916841, guid: 74c0dfff25c1f104382fcabf0479898d, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 87
+      objectReference: {fileID: 0}
+    - target: {fileID: 7477967184759916843, guid: 74c0dfff25c1f104382fcabf0479898d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7477967184759916843, guid: 74c0dfff25c1f104382fcabf0479898d, type: 3}
       propertyPath: m_StaticEditorFlags
